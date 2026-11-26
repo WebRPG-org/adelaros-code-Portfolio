@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spirits & Such - Our Staff</title>
+    <link rel="stylesheet" href="SCSstyles.css">
+    <style>
+        .hero {
+            background: linear-gradient(135deg, #0a1a0a 0%, #1a3a1a 50%, #0a1a0a 100%) !important;
+        }
+
+
+        /* Staff featured card */
+        .staff-featured {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            border: 2px solid #8a2be2;
+            border-radius: 10px;
+            padding: 30px;
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .staff-featured img {
+            width: 160px;
+            height: 160px;
+            border-radius: 8px;
+            object-fit: cover;
+            border: 3px solid #8a2be2;
+            flex-shrink: 0;
+        }
+
+        .staff-featured .role-badge {
+            background-color: #8a2be2;
+            color: white;
+            padding: 3px 12px;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        @media (max-width: 600px) {
+            .about-grid { grid-template-columns: 1fr; }
+        }
+
+        .about-block {
+            background-color: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 20px;
+        }
+
+        .about-block h3 {
+            margin-bottom: 10px;
+        }
+
+        .about-block p {
+            color: #aaaaaa;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+   <header>
+    <nav>
+        <h1><a class="nav-brand" href="index.html">Spirits &amp; Such Consultation Services</a></h1>
+      </header>
+        <ul class="nav-links">
+            <!-- Home -->
+            <a href="index.html">Home</a>&nbsp;
+            <!-- Booking -->
+            <a href="booking.html">Booking</a>&nbsp;
+            <!-- Staff -->
+            <a href="about.html">About</a>&nbsp;
+            <a href="contact.html" class="active">Contact</a>&nbsp;
+        </ul>
+    </nav>
+
+    <div class="hero" style="padding: 60px 40px;">
+        <h1>Spirits &amp; Such Consultation Services<br>Staff</h1>
+        <p>Meet the experts behind the magic</p>
+    </div>
+
+    <main>
+
+        <!-- HTML5 ELEMENT #3: SVG graphic -->
+        <section class="section-gap" style="text-align: center;">
+            <!-- SVG: Advanced HTML5 element - decorative divider/logo -->
+            <svg width="200" height="80" viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg" aria-label="Decorative spiritual eye emblem">
+                <ellipse cx="100" cy="40" rx="90" ry="35" fill="none" stroke="#8a2be2" stroke-width="2"/>
+                <circle cx="100" cy="40" r="18" fill="#8a2be2" opacity="0.3"/>
+                <circle cx="100" cy="40" r="10" fill="#cc99ff"/>
+                <circle cx="100" cy="40" r="4" fill="#ffffff"/>
+                <line x1="20" y1="40" x2="55" y2="40" stroke="#8a2be2" stroke-width="1.5"/>
+                <line x1="145" y1="40" x2="180" y2="40" stroke="#8a2be2" stroke-width="1.5"/>
+                <!-- Eyelashes top -->
+                <line x1="70" y1="14" x2="72" y2="22" stroke="#8a2be2" stroke-width="1.2"/>
+                <line x1="100" y1="5" x2="100" y2="14" stroke="#8a2be2" stroke-width="1.2"/>
+                <line x1="130" y1="14" x2="128" y2="22" stroke="#8a2be2" stroke-width="1.2"/>
+            </svg>
+            <p class="text-muted" style="margin-top: 8px;"><em>Guided by sight beyond sight</em></p>
+        </section>
+
+        <!-- SECTION: About the Company -->
+        <section class="section-gap">
+            <h2>About Our Company</h2>
+            <p>
+                <strong>Spirits &amp; Such Consultation Services</strong> 
+            </p>
+            <p>
+               Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+            
+            <div class="about-grid">
+                <div class="about-block">
+                    <h3>Our Mission</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                </div>
+                <div class="about-block">
+                    <h3>Our Promise</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                </div>
+                <div class="about-block">
+                    <h3>Our History</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                </div>
+                <div class="about-block">
+                    <h3>Our Certifications</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: Staff -->
+        <section class="section-gap">
+            <h2>Meet the Team</h2>
+
+            <div class="staff-featured">
+                <!-- IMAGE #5 with alt text -->
+                <img src="reigen.png" height="100%" width="100% alt=" Reigen Aritaka, CEO of Spirits and Such">
+                <div>
+                    <span class="role-badge">CEO &amp; Founder</span>
+                    <h3 style="font-size: 1.5rem;">Reigen Arataka</h3>
+                    <p>
+                        <em>Reigen Arataka</em> is the visionary founder of Spirits &amp; Such.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="staff-grid">
+
+                <div class="staff-card">
+                    <img src="serizawa.png" alt="Portrait of Katsuya Serizawa, Assistant 2" width="100" height="100">
+                    <h3>Katsuya Serizawa</h3>
+                    <p>Assistant Consultant</p>
+                    <p style="font-size: 0.8rem; color: #666; margin-top: 6px;">Specializes in location cleansing and object appraisal.</p>
+                </div>
+
+                <!-- IMAGE #7 with alt text -->
+                <div class="staff-card">
+                    <img src="mobu.png" alt="Portrait of Shigeo Kageyama, Assistant 1" width="100" height="100">
+                    <h3>Shigeo Kageyama</h3>
+                    <p>Assistant Consultant</p>
+                    <p style="font-size: 0.8rem; color: #666; margin-top: 6px;">Expert in aura reading and energy field analysis.</p>
+                </div>
+
+                <!-- IMAGE #8 with alt text -->
+                <div class="staff-card">
+                    <img src="tome.png" alt="Portrait of Tome Kurata, Secretary" width="100" height="100">
+                    <h3>Tome Kurata</h3>
+                    <p>Secretary</p>
+                    <p style="font-size: 0.8rem; color: #666; margin-top: 6px;">Manages scheduling, client relations, and all office operations.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- External link -->
+        <section class="section-gap">
+            <h2>Want to Join Our Team?</h2>
+            <p>We are always looking for talented Espers with a genuine connection to the spiritual world.</p>
+            <p>
+                Learn about the field
+                <a href="https://mob-psycho-100.fandom.com/wiki/Espers" target="_blank" rel="noopener" style="color: #cc99ff;">Espers Association ↗</a>,
+                then reach out via our <a href="contact.html" style="color: #cc99ff;">Contact page</a>.
+            </p>
+        </section>
+
+        <!-- Image citation -->
+        <section>
+            <p class="text-muted" style="font-size: 0.78rem; border-top: 1px solid #333; padding-top: 12px;">
+               <figcaption>
+    Arataka Reigen, Shigeo Kageyama, Tome Kurata, Katsuya Serizawa. From <em>Mob Psycho 100</em> [Anime series]. (2016). Studio Bones.
+</figcaption>
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Spirits &amp; Such Consultation Services &nbsp;|&nbsp;
+            <a href="contact.html">Contact Us</a> &nbsp;|&nbsp;
+            <a href="booking.html">Book Now</a>
+        </p>
+    </footer>
+
+</body>
+</html>

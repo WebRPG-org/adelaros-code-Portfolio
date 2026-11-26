@@ -1,0 +1,8 @@
+[
+null,
+{"id":1,"battlerName":"ellan","characterIndex":0,"characterName":"ella","classId":9,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"ella","traits":[],"initialLevel":1,"maxLevel":99,"name":"","nickname":"You","note":"","profile":""},
+{"id":2,"battlerName":"evaf","characterIndex":0,"characterName":"eva","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"eva","traits":[],"initialLevel":1,"maxLevel":99,"name":"Eva","nickname":"","note":"","profile":""},
+{"id":3,"battlerName":"mateo","characterIndex":0,"characterName":"mateo","classId":2,"equips":[31,0,0,0,0],"faceIndex":5,"faceName":"Mateo","traits":[],"initialLevel":1,"maxLevel":99,"name":"Mateo","nickname":"","note":"","profile":""},
+{"id":4,"battlerName":"ella","characterIndex":0,"characterName":"ellab","classId":3,"equips":[31,0,0,0,0],"faceIndex":0,"faceName":"ellab","traits":[],"initialLevel":1,"maxLevel":99,"name":"Ella Beach","nickname":"","note":"","profile":""},
+{"id":5,"battlerName":"ghost2","characterIndex":2,"characterName":"SF_Monster","classId":2,"equips":[0,0,0,0,0],"faceIndex":2,"faceName":"SF_Monster","traits":[],"initialLevel":1,"maxLevel":99,"name":"Unknown","nickname":"","note":"<Character Image Width: 48>\n<Character Image Height: 48>","profile":""}
+]

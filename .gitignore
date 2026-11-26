@@ -1,0 +1,5 @@
+# RPG Maker save files
+**/save/*.rmmzsave
+
+# RPG Maker temporary files
+**/save/*.json
