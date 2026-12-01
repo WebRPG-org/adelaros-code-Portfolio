@@ -501,10 +501,15 @@ h2 {
   max-width: 48rem;
 }
 
+.case-study-content-wide {
+  max-width: 54rem;
+}
+
 .case-study-section {
   display: grid;
   grid-template-columns: minmax(8rem, 0.35fr) minmax(0, 1fr);
   gap: clamp(1.5rem, 5vw, 4rem);
+  align-items: start;
   padding-block: 2.5rem;
   border-bottom: 1px solid var(--line);
 }
@@ -534,6 +539,10 @@ h2 {
   margin-top: 1.5rem;
   border: 1px solid var(--line);
   border-radius: 0.25rem;
+}
+
+.case-study-method .case-study-image {
+  grid-column: 1 / -1;
 }
 
 .case-study-screenshot-placeholder {
