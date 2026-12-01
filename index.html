@@ -40,7 +40,7 @@
         <a class="button button-primary" href="#work">View My Work</a>
         <a class="button button-secondary" href="#contact">Contact</a>
       </div>
-      <p class="hero-note">Thoughtful digital experiences, grounded in people and how they use them.</p>
+      <p class="hero-note">I study how people think, read, and behave, then use that to build better interfaces.</p>
     </section>
 
     <section class="section page-width" id="work" aria-labelledby="work-title">
@@ -54,8 +54,9 @@
 
       <div class="project-list">
         <article class="project">
-          <div class="project-visual project-carousel" aria-label="IRON LOG wireframe images">
+          <div class="project-visual project-carousel" role="group" aria-label="IRON LOG wireframe images">
             <div class="carousel-slides">
+              <!-- TODO: Replace the generic page-number alt text below with descriptions of each wireframe screen. -->
               <img class="carousel-slide is-active" src="images/iron-log/iron-log-01.png" alt="IRON LOG wireframe page 1">
               <img class="carousel-slide" src="images/iron-log/iron-log-02.png" alt="IRON LOG wireframe page 2" loading="lazy">
               <img class="carousel-slide" src="images/iron-log/iron-log-03.png" alt="IRON LOG wireframe page 3" loading="lazy">
@@ -95,7 +96,7 @@
         </article>
 
         <article class="project">
-          <div class="project-visual project-carousel" aria-label="Spirits & Such Consultation Website pages">
+          <div class="project-visual project-carousel" role="group" aria-label="Spirits & Such Consultation Website pages">
             <div class="carousel-slides">
               <img class="carousel-slide is-active" src="images/spirits-full-01.png" alt="Spirits & Such consultation website, page 1: homepage">
               <img class="carousel-slide" src="images/spirits-full-02.png" alt="Spirits & Such consultation website, page 2: booking" loading="lazy">
@@ -133,7 +134,7 @@
         </article>
 
         <article class="project">
-          <div class="project-visual project-carousel" aria-label="Paul Graham website redesign pages">
+          <div class="project-visual project-carousel" role="group" aria-label="Paul Graham website redesign pages">
             <div class="carousel-slides">
               <img class="carousel-slide is-active" src="images/paul-full-01.png" alt="Paul Graham redesign, page 1: home">
               <img class="carousel-slide" src="images/paul-full-02.png" alt="Paul Graham redesign, page 2: essays" loading="lazy">
@@ -154,7 +155,7 @@
             <div class="project-links">
               <a class="text-link" href="https://www.paulgraham.com/" target="_blank" rel="noopener noreferrer">View original website <span aria-hidden="true">↗</span></a>
               <a class="text-link" href="https://www.figma.com/design/yoIpRmazcrC4qq9uZ7NfCg/HCI-520-Paul?m=auto&amp;t=nLPdRU1t44hQ7auZ-6" target="_blank" rel="noopener noreferrer">View in Figma <span aria-hidden="true">↗</span></a>
-              <a class="text-link" href="HCI-520-Paul.pdf" target="_blank" rel="noopener">View design PDF <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="images/HCI-520-Paul.pdf" target="_blank" rel="noopener">View design PDF <span aria-hidden="true">↗</span></a>
             </div>
             <div class="process-notes">
               <p class="process-title">Redesign highlights</p>
@@ -170,7 +171,7 @@
         </article>
 
         <article class="project">
-          <div class="project-visual project-carousel" aria-label="BEACH DAY game screenshots">
+          <div class="project-visual project-carousel" role="group" aria-label="BEACH DAY game screenshots">
             <div class="carousel-slides">
               <img class="carousel-slide is-active" src="images/beach-day/01-title-screen.png" alt="BEACH DAY FINAL title screen with New Game, Continue, and Options">
               <img class="carousel-slide" src="images/beach-day/02-menu.png" alt="BEACH DAY in-game menu showing Alissa's character status and game options" loading="lazy">
@@ -201,7 +202,7 @@
         </article>
 
         <article class="project">
-          <div class="project-visual project-carousel project-carousel-single" aria-label="Teenage Mutant Ninja Artists Virtual Art Gallery poster">
+          <div class="project-visual project-carousel project-carousel-single" role="group" aria-label="Teenage Mutant Ninja Artists Virtual Art Gallery poster">
             <div class="carousel-slides">
               <img class="carousel-slide is-active" src="images/tmnt-art-gallery-poster.png" alt="Poster for the Teenage Mutant Ninja Artists Virtual Art Gallery, featuring artwork by Raffaello Sanzio da Urbino and Leonardo da Vinci, a gallery preview, and a QR code">
             </div>
@@ -219,9 +220,28 @@
                 <li><strong>Website:</strong> Collaborated with Kaela Crowe to create a Google Sites gallery featuring artists of our choice.</li>
                 <li><strong>Visual presentation:</strong> Designed a flyer with a video showcasing the artwork.</li>
                 <li><strong>Teamwork:</strong> Contributed to other shared project responsibilities.</li>
-                <li>Project images and additional details will be added later.</li>
               </ul>
             </div>
+          </div>
+        </article>
+        <article class="project project-text-only">
+          <div class="project-content">
+            <p class="project-index">06 <span>·</span> HCI research</p>
+            <h3>Does Jargon in Job Postings Keep Students from Applying?</h3>
+            <div class="project-links">
+              <a class="text-link" href="jargon-job-postings-case-study.html">HCI capstone research, in progress.</a>
+            </div>
+            <img class="case-study-image" src="HCI-550-Capstone-Flowchart.png" alt="Flowchart of the HCI capstone study method">
+          </div>
+        </article>
+        <article class="project project-text-only">
+          <div class="project-content">
+            <p class="project-index">07 <span>·</span> Linguistics research</p>
+            <h3>Phonological Segmentation Research Assistant</h3>
+            <div class="project-links">
+              <a class="text-link" href="phonological-segmentation-research-assistant.html">View research assistant case study</a>
+            </div>
+            <img class="case-study-screenshot-placeholder project-screenshot" src="phonological-segmentation-praat-screenshot.png" alt="Praat waveform and text grid used in the phonological segmentation research">
           </div>
         </article>
       </div>
@@ -236,24 +256,39 @@
         </div>
         <p class="section-intro">Research, design, and the tools to bring ideas into focus.</p>
       </div>
-      <ul class="skill-list">
-        <li>Figma <span>Intermediate</span></li>
-        <li>HTML / HTML5 <span>Basic</span></li>
-        <li>CSS <span>Basic</span></li>
-        <li>Java</li>
-        <li>JavaScript</li>
-        <li>Praat</li>
-        <li>JASP</li>
-        <li>React</li>
-        <li>Node.js</li>
-        <li>Visual Studio Code</li>
-        <li>Survey design</li>
-        <li>Usability testing</li>
-        <li>Wireframing</li>
-        <li>User flow diagrams</li>
-        <li>User journey maps</li>
-        <li>User research</li>
-      </ul>
+      <div class="skill-groups">
+        <section class="skill-group" aria-labelledby="research-skills">
+          <h3 id="research-skills">Research</h3>
+          <ul class="skill-list">
+            <li>Survey design</li>
+            <li>User research</li>
+            <li>Usability testing</li>
+            <li>Praat</li>
+            <li>JASP</li>
+          </ul>
+        </section>
+        <section class="skill-group" aria-labelledby="design-skills">
+          <h3 id="design-skills">Design</h3>
+          <ul class="skill-list">
+            <li>Figma</li>
+            <li>Wireframing</li>
+            <li>User flow diagrams</li>
+            <li>User journey maps</li>
+          </ul>
+        </section>
+        <section class="skill-group" aria-labelledby="development-skills">
+          <h3 id="development-skills">Development</h3>
+          <ul class="skill-list">
+            <li>HTML5</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>Node.js</li>
+            <li>Java</li>
+            <li>Visual Studio Code</li>
+          </ul>
+        </section>
+      </div>
     </section>
 
     <section class="section section-ruled page-width" id="about" aria-labelledby="about-title">
@@ -267,14 +302,14 @@
         <img class="about-portrait" src="DSC01226.jpg" alt="Alissa De La Rosa standing outdoors in front of autumn foliage">
         <div class="education-list">
         <article class="education-item">
-          <p class="education-date">Graduating May</p>
+          <p class="education-date">Graduating May 2027</p>
           <div>
             <h3>M.A. Human-Computer Interaction</h3>
             <p>SUNY Oswego</p>
           </div>
         </article>
         <article class="education-item">
-          <p class="education-date">Undergraduate</p>
+          <p class="education-date">Graduated December 2025</p>
           <div>
             <h3>B.A. Linguistics</h3>
             <p>Minors in Psychology and Cognitive Science</p>
@@ -282,6 +317,8 @@
         </article>
         </div>
       </div>
+      <p>Currently, I am a graduate student at SUNY Oswego studying Human-Computer Interaction. Originally, I focused on cognitive science, psychology, and linguistics. I am interested in HCI because I am deeply interested in how people decide, think, and read, and I want to translate this into usable solutions.</p>
+      <p>Currently, I have conducted participant research for a phonology project, researched how language in job postings influences students' desire to apply, and have also designed using Figma and coded using Java, HTML, and React to create websites. I am seeking either a design or research position to allow me to further relate social sciences to user experience.</p>
     </section>
 
     <section class="section contact-section page-width" id="contact" aria-labelledby="contact-title">

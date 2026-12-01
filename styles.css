@@ -462,6 +462,94 @@ h2 {
   border-top: 1px solid var(--line);
 }
 
+.skill-groups {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.skill-group h3 {
+  margin: 0 0 1rem;
+  color: var(--navy);
+  font-family: var(--title-font);
+  font-size: 1.55rem;
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+}
+
+.skill-group .skill-list {
+  display: block;
+  border-top: 1px solid var(--line);
+}
+
+.case-study-header {
+  padding-block: 5.5rem 3.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.case-study-header h1 {
+  max-width: 18ch;
+  margin: 1.2rem 0 0;
+  color: var(--navy);
+  font-family: var(--title-font);
+  font-size: clamp(2.8rem, 7vw, 5.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+}
+
+.case-study-content {
+  max-width: 48rem;
+}
+
+.case-study-section {
+  display: grid;
+  grid-template-columns: minmax(8rem, 0.35fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 5vw, 4rem);
+  padding-block: 2.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.case-study-section h2 {
+  margin: 0;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+}
+
+.case-study-section p {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.case-study-section.case-study-text {
+  grid-template-columns: 1fr;
+}
+
+.project-text-only {
+  grid-template-columns: 1fr;
+}
+
+.case-study-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-top: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 0.25rem;
+}
+
+.case-study-screenshot-placeholder {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-top: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 0.25rem;
+}
+
+.project-screenshot {
+  max-height: 21rem;
+  object-fit: contain;
+}
+
 .skill-list li {
   min-height: 4rem;
   display: flex;
@@ -605,6 +693,10 @@ h2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .skill-groups {
+    grid-template-columns: 1fr;
+  }
+
   .about-portrait-layout {
     grid-template-columns: 1fr;
   }
@@ -616,6 +708,11 @@ h2 {
   .contact-details {
     grid-template-columns: 1fr;
     gap: 0.85rem;
+  }
+
+  .case-study-section {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
   }
 }
 
